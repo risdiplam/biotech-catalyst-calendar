@@ -696,15 +696,7 @@
   "ticker": "DBVT",
   "item": "DBVT Viaskin Peanut Patch BLA submitted Sep 29, 2026 \u2014 acceptance pending",
   "kind": "filing_watch",
-  "detail": "BLA submitted to FDA Sep 29, 2026 for Viaskin Peanut Patch in peanut allergy (ages 4-7); company requested Priority Review (per Sep 29, 2026 GlobeNewswire PR + 8-K). No acceptance disclosure yet. If priority review granted, PDUFA would fall ~March 2027 \u2014 admit a PDUFA row on acceptance with the assigned date. DBVT (Nasdaq; Euronext Paris: DBV) is a new ticker for the calendar. Re-checked Oct 20, 2026: still no FDA acceptance disclosure; remains a watch item.",
-  "source": "Monthly refresh 2026-10-01 (Coordinator A)"
- },
- {
-  "category": "watch_candidate",
-  "ticker": "UNCY",
-  "item": "UNCY OLC NDA resubmitted Sep 30, 2026 \u2014 acceptance expected ~late Oct 2026",
-  "kind": "filing_watch",
-  "detail": "Unicycive resubmitted the NDA for oxylanthanum carbonate (OLC), oral phosphate binder for hyperphosphatemia in CKD dialysis patients, Sep 30, 2026, with 12 months of stability data from a new manufacturing vendor. Company anticipates FDA acceptance within 30 days and a new PDUFA date ~6 months from resubmission (per Sep 30, 2026 announcement). Admit a PDUFA row on acceptance with the assigned date. UNCY (Nasdaq) is a new ticker for the calendar. Re-checked Oct 20, 2026: still no FDA acceptance disclosure (company anticipated acceptance ~late Oct 2026); remains a watch item.",
+  "detail": "BLA submitted to FDA Sep 29, 2026 for Viaskin Peanut Patch in peanut allergy (ages 4-7); company requested Priority Review (per Sep 29, 2026 GlobeNewswire PR + 8-K). No acceptance disclosure yet. If priority review granted, PDUFA would fall ~March 2027 \u2014 admit a PDUFA row on acceptance with the assigned date. DBVT (Nasdaq; Euronext Paris: DBV) is a new ticker for the calendar. Re-checked Oct 20, 2026: still no FDA acceptance disclosure; remains a watch item. Re-checked 2026-11-01: DBV's Q3 update (Oct 28, 2026) confirms the FDA filing-completeness / Priority Review determination for the 4-7 BLA is still expected in Q4 2026 \u2014 no acceptance yet; the toddler BLA (ages 1-3) is now a calendar row (v41-0019, guided 2027 submission).",
   "source": "Monthly refresh 2026-10-01 (Coordinator A)"
  },
  {
@@ -742,7 +734,7 @@
   "ticker": "BAYRY",
   "kind": "filing_watch",
   "item": "BAYRY Lynkuet (elinzanetant) sNDA accepted + Priority Review Sep 28, 2026 \u2014 no PDUFA date disclosed",
-  "detail": "FDA accepted the Lynkuet sNDA and granted Priority Review (announced Sep 28, 2026), but no PDUFA target date has been disclosed. Admit a PDUFA row when a date is assigned/disclosed.",
+  "detail": "FDA accepted the Lynkuet sNDA and granted Priority Review (announced Sep 28, 2026), but no PDUFA target date has been disclosed. Admit a PDUFA row when a date is assigned/disclosed. Re-checked 2026-11-01: still no PDUFA date disclosed.",
   "source": "Monthly refresh 2026-10-20 (pulled-forward audit)"
  },
  {
