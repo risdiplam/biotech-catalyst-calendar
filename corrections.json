@@ -1,6 +1,17 @@
 {
  "log": [
   {
+   "date": "2026-12-01",
+   "entries": [
+    "Eleven new 2027 catalysts added: nine FDA decision dates \u2014 VIASKIN Peanut Patch (DBVT) on September 29, 2027; BRIUMVI single-dose initiation (TGTX) on July 10, 2027; Jideytro for TKI-naive ROS1-positive NSCLC (GSK) on July 23, 2027; REVTORPYK for PIK3CA-mutant breast cancer (CELC) on June 25, 2027; sacituzumab tirumotecan for endometrial cancer (MRK) on June 15, 2027; IDVYNSO in treatment-naive and virologically suppressed HIV-1 (MRK) on April 22, 2027; Vyglxia for spinocerebellar ataxia (BHVN) in Q1 2027; povetacicept for IgA nephropathy (VRTX) by February 28, 2027 \u2014 plus the 69th ASH Annual Meeting (December 4\u20137, 2027, San Diego) and an IDEAYA CDKN2A IND targeted for H1 2027.",
+    "Two regulatory watches upgraded to FDA decision dates: ifezuntirgene inilparvovec for Huntington\u2019s disease (QURE) on May 1, 2027, and selinexor plus ruxolitinib for myelofibrosis (KPTI) on June 28, 2027.",
+    "First completed-event outcome recorded: the TroFuse-015 trial of sacituzumab tirumotecan met its overall-survival endpoint on November 20, 2026 (gastroesophageal adenocarcinoma); the PFS secondary endpoint was not met.",
+    "Fourteen inferred readout rows removed after registry checks: two trials terminated (Xenon azetukalner in major depressive disorder; AbbVie livmoniplimab combination) and twelve whose primary-completion dates moved out of 2027 or into 2026 with no company guidance to support a 2027 readout.",
+    "Seven inferred rows re-dated to a different 2027 quarter on registry primary-completion moves; nine more had their registry dates updated with the quarter unchanged.",
+    "Watchlist: MLTX sonelokimab BLA accepted November 30, 2026, with the FDA decision date expected in mid-December; the DBVT, QURE, KPTI, CELC, AQST, PVLA and ASH 2027 watches graduated into calendar rows."
+   ]
+  },
+  {
    "date": "2026-11-01",
    "entries": [
     "Three FDA decision dates added: oxylanthanum carbonate (UNCY) on March 25, 2027, QTORIN rapamycin (PVLA) on February 28, 2027, and mitapivat in sickle cell disease (AGIO) on February 1, 2027.",
