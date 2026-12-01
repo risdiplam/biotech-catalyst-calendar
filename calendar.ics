@@ -75,7 +75,7 @@ DTSTART;VALUE=DATE:20270303
 SUMMARY:EXEL — zanzalintinib (XL092) + atezolizumab (Tecentriq) PDUFA decision
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Indication: previously treated metastatic colorectal cancer\nNote: FDA extended the original 2026-12-03 target action date to 2027-03-03 after updated safety and efficacy data submitted in response to an FDA information request were classified as a major amendment. Disclosed by the company via Form 8-K (Item 8.01) filed 2026-09-11\; no standalone company PR exists — sourced via Reuters' direct quote of the filing.\nDate quality: hard (2027-03-03)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0086\nSource: https://www.sec.gov/cgi-bin/browse-edgar?CIK=EXEL&owner=exclude&action=getcompany&Find=Search
+DESCRIPTION:Indication: previously treated metastatic colorectal cancer\nNote: FDA extended the original 2026-12-03 target action date to 2027-03-03 after updated safety and efficacy data submitted in response to an FDA information request were classified as a major amendment. Disclosed by the company via Form 8-K (Item 8.01) filed 2026-09-11\; no standalone company PR exists — sourced via Reuters' direct quote of the filing.\n[2026-12-01 link sweep] Browser-verified 2026-12-0\nDate quality: hard (2027-03-03)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0086\nSource: https://www.sec.gov/cgi-bin/browse-edgar?CIK=EXEL&owner=exclude&action=getcompany&Find=Search
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0094@biotech-catalyst-calendar
@@ -219,7 +219,7 @@ DTSTART;VALUE=DATE:20270210
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: International Stroke Conference 2027\, February 10–12\, 2027\, George R. Brown Convention Center\, Houston\, Texas. AHA annual stroke science meeting (pre-cons February 9).\nDate quality: hard (2027-02-10)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0234\nSource: https://professional.heart.org/en/meetings
+DESCRIPTION:Note: International Stroke Conference 2027\, February 10–12\, 2027\, George R. Brown Convention Center\, Houston\, Texas. AHA annual stroke science meeting (pre-cons February 9).\n[2026-12-01 link sweep] Browser-verified 2026-12-01: American Heart Association professional meetings page loads.\nDate quality: hard (2027-02-10)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0234\nSource: https://professional.heart.org/en/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0235@biotech-catalyst-calendar
@@ -300,7 +300,7 @@ DTSTART;VALUE=DATE:20270719
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: AHA BCVS Scientific Sessions 2027\, July 19–22\, 2027\, Westin Boston Seaport District\, Boston\, Massachusetts. Basic cardiovascular sciences sessions.\nDate quality: hard (2027-07-19)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0243\nSource: https://professional.heart.org/en/meetings
+DESCRIPTION:Note: AHA BCVS Scientific Sessions 2027\, July 19–22\, 2027\, Westin Boston Seaport District\, Boston\, Massachusetts. Basic cardiovascular sciences sessions.\n[2026-12-01 link sweep] Browser-verified 2026-12-01: American Heart Association professional meetings page loads.\nDate quality: hard (2027-07-19)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0243\nSource: https://professional.heart.org/en/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0244@biotech-catalyst-calendar
@@ -309,7 +309,7 @@ DTSTART;VALUE=DATE:20270722
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: AHA Vascular Discovery: From Genes to Medicine Scientific Sessions 2027\, July 22–25\, 2027\, Westin Boston Seaport District\, Boston\, Massachusetts. Vascular biology research meeting.\nDate quality: hard (2027-07-22)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0244\nSource: https://professional.heart.org/en/meetings
+DESCRIPTION:Note: AHA Vascular Discovery: From Genes to Medicine Scientific Sessions 2027\, July 22–25\, 2027\, Westin Boston Seaport District\, Boston\, Massachusetts. Vascular biology research meeting.\n[2026-12-01 link sweep] Browser-verified 2026-12-01: American Heart Association professional meetings page loads.\nDate quality: hard (2027-07-22)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0244\nSource: https://professional.heart.org/en/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0245@biotech-catalyst-calendar
@@ -831,7 +831,7 @@ DTSTART;VALUE=DATE:20270301
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: Birmingham\, UK (Birmingham Conference & Events Centre)\; microbiome science and therapeutics\nDate quality: hard (2027-03-01)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0304\nSource: https://www.bsg.org.uk/events/bsg-gut-microbiota-for-health-conference-2027
+DESCRIPTION:Note: Birmingham\, UK (Birmingham Conference & Events Centre)\; microbiome science and therapeutics\n[2026-12-01 link sweep] Browser-verified 2026-12-01: BSG Gut Microbiota for Health Conference 2027 page loads (Mar 1-2\, 2027\, ICC Birmingham).\nDate quality: hard (2027-03-01)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0304\nSource: https://www.bsg.org.uk/events/bsg-gut-microbiota-for-health-conference-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0305@biotech-catalyst-calendar
@@ -1443,7 +1443,7 @@ DTSTART;VALUE=DATE:20271111
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: 74th STSA Annual Meeting\, November 11-14 2027\, Hyatt Regency Lost Pines Resort & Spa\, Cedar Creek\, TX. Distinct conference from ACAAI 2027 Annual Scientific Meeting (separate event\, separate organizer)\; shares only the start date 2027-11-11 — not a duplicate.\nDate quality: hard (2027-11-11)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0372\nSource: https://stsa.org/meeting/archives/
+DESCRIPTION:Note: 74th STSA Annual Meeting\, November 11-14 2027\, Hyatt Regency Lost Pines Resort & Spa\, Cedar Creek\, TX. Distinct conference from ACAAI 2027 Annual Scientific Meeting (separate event\, separate organizer)\; shares only the start date 2027-11-11 — not a duplicate.\n[2026-12-01 link sweep] Browser-verified 2026-12-01: STSA meeting-archives page loads\; 74th Annual Meeting Nov 11-14\, 2027\, Cedar Creek\, TX \nDate quality: hard (2027-11-11)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0372\nSource: https://stsa.org/meeting/archives/
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0373@biotech-catalyst-calendar
@@ -1614,7 +1614,7 @@ DTSTART;VALUE=DATE:20270605
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Indication: nuclear medicine / molecular imaging / theranostics\nNote: SNMMI 2027 Annual Meeting\, June 5-8 2027\, Walter E. Washington Convention Center\, Washington\, DC. Source: SNMMI official annual meeting page (organizer-owned\, verified 2026-09-18).\nDate quality: hard (2027-06-05)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0392\nSource: https://snmmi.org/AM
+DESCRIPTION:Indication: nuclear medicine / molecular imaging / theranostics\nNote: SNMMI 2027 Annual Meeting\, June 5-8 2027\, Walter E. Washington Convention Center\, Washington\, DC. Source: SNMMI official annual meeting page (organizer-owned\, verified 2026-09-18).\n[2026-12-01 link sweep] Browser-verified 2026-12-01: snmmi.org/AM loads\; SNMMI Annual Meeting page\, 2027 dates Jun 5-8\, Washington\, DC.\nDate quality: hard (2027-06-05)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0392\nSource: https://snmmi.org/AM
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0393@biotech-catalyst-calendar
@@ -1785,7 +1785,7 @@ DTSTART;VALUE=DATE:20270916
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Note: ISHA – The Hip Preservation Society\; organizer announcement states dates changed to 16-18 September 2027\, Ottawa\, Canada (19th Annual Scientific Meeting).\nDate quality: hard (2027-09-16)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0411\nSource: https://www.ishasoc.net/isha-2027-annual-scientific-meeting-host-destination-announced/
+DESCRIPTION:Note: ISHA – The Hip Preservation Society\; organizer announcement states dates changed to 16-18 September 2027\, Ottawa\, Canada (19th Annual Scientific Meeting).\n[2026-12-01 link sweep] Prior source URL returned 404 (confirmed by automated fetch and live browser)\; replaced with the organizer’s current 2027 meeting page\, verified in the browser and by a second fetch: ISHA Annual Scientific Meeting 2027\, S\nDate quality: hard (2027-09-16)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0411\nSource: https://www.ishasoc.net/conference/isha-annual-scientific-meeting-2027-ottawa-canada/
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0412@biotech-catalyst-calendar
@@ -1866,7 +1866,7 @@ DTSTART;VALUE=DATE:20270224
 SUMMARY:Conference
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Indication: obstetrics & gynecology medical education\nNote: 2027 CREOG & APGO Annual Meeting (CAAM)\, February 24-27\, 2027\, Denver\, Colorado. Joint annual meeting of the Council on Resident Education in Obstetrics and Gynecology (CREOG) and the Association of Professors of Gynecology & Obstetrics (APGO)\; theme: Fostering Inspiration - Equipping and Empowering Medical Educators in OB/GYN. Source: ACOG organizer-owned meeting page (verified 2026-09-18).\nDate quality: hard (2027-02-24)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0421\nSource: https://www.acog.org/education-and-events/meetings/creog-apgo-annual-meeting
+DESCRIPTION:Indication: obstetrics & gynecology medical education\nNote: 2027 CREOG & APGO Annual Meeting (CAAM)\, February 24-27\, 2027\, Denver\, Colorado. Joint annual meeting of the Council on Resident Education in Obstetrics and Gynecology (CREOG) and the Association of Professors of Gynecology & Obstetrics (APGO)\; theme: Fostering Inspiration - Equipping and Empowering Medical Educators in OB/GYN. Source: ACOG organizer-owned meeting page (verified 2026-09-18).\n[2026\nDate quality: hard (2027-02-24)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v16-0421\nSource: https://www.acog.org/education-and-events/meetings/creog-apgo-annual-meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:v16-0422@biotech-catalyst-calendar
@@ -2280,7 +2280,7 @@ DTSTART;VALUE=DATE:20270201
 SUMMARY:IPAY 2029 selected-drug list Pricing decision
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-DESCRIPTION:Indication: Medicare drug price negotiation\nNote: CMS publishes the Medicare Drug Price Negotiation selected-drug list for IPAY 2029 (up to 20 Part B/D drugs\; first cycle at the 20-drug scale) — statutory deadline 2027-02-01. Per the proposed-rule summary: "for IPAY 2029\, this information would be published no later than February 1\, 2027." Statutory date\, hard. Ticker-agnostic sector event.\nDate quality: hard (2027-02-01)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v19-0033\nSource: https://www.hfma.org/wp-content/uploads/2026/06/510136_Medicare_Drug_Price_Negotiation_Program_Proposed_Rule_Summary.pdf
+DESCRIPTION:Indication: Medicare drug price negotiation\nNote: CMS publishes the Medicare Drug Price Negotiation selected-drug list for IPAY 2029 (up to 20 Part B/D drugs\; first cycle at the 20-drug scale) — statutory deadline 2027-02-01. Per the proposed-rule summary: "for IPAY 2029\, this information would be published no later than February 1\, 2027." Statutory date\, hard. Ticker-agnostic sector event.\n[2026-12-01 link sweep] Browser-verified 2026-12-01: HFM\nDate quality: hard (2027-02-01)\nDetails: https://risdiplam.github.io/biotech-catalyst-calendar/#/event/v19-0033\nSource: https://www.hfma.org/wp-content/uploads/2026/06/510136_Medicare_Drug_Price_Negotiation_Program_Proposed_Rule_Summary.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:v19-0034@biotech-catalyst-calendar

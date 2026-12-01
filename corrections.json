@@ -3,6 +3,12 @@
   {
    "date": "2026-12-01",
    "entries": [
+    "One dead source link replaced: the ISHA 2027 meeting announcement URL returned a 404 and now points to the organizer\u2019s current 2027 meeting page (September 16\u201318, 2027, Ottawa). Seventeen rows were re-verified in a real browser as part of the December link check; the remaining bot-walled source links (GlobeNewswire, BusinessWire, SEC) load fine in a browser and were spot-checked."
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "entries": [
     "Eleven new 2027 catalysts added: nine FDA decision dates \u2014 VIASKIN Peanut Patch (DBVT) on September 29, 2027; BRIUMVI single-dose initiation (TGTX) on July 10, 2027; Jideytro for TKI-naive ROS1-positive NSCLC (GSK) on July 23, 2027; REVTORPYK for PIK3CA-mutant breast cancer (CELC) on June 25, 2027; sacituzumab tirumotecan for endometrial cancer (MRK) on June 15, 2027; IDVYNSO in treatment-naive and virologically suppressed HIV-1 (MRK) on April 22, 2027; Vyglxia for spinocerebellar ataxia (BHVN) in Q1 2027; povetacicept for IgA nephropathy (VRTX) by February 28, 2027 \u2014 plus the 69th ASH Annual Meeting (December 4\u20137, 2027, San Diego) and an IDEAYA CDKN2A IND targeted for H1 2027.",
     "Two regulatory watches upgraded to FDA decision dates: ifezuntirgene inilparvovec for Huntington\u2019s disease (QURE) on May 1, 2027, and selinexor plus ruxolitinib for myelofibrosis (KPTI) on June 28, 2027.",
     "First completed-event outcome recorded: the TroFuse-015 trial of sacituzumab tirumotecan met its overall-survival endpoint on November 20, 2026 (gastroesophageal adenocarcinoma); the PFS secondary endpoint was not met.",
